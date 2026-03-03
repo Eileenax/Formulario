@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Parcel Sandbox</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div id="app">
+      <form id="form">
+        <div class="container">
+          <h1>Sign Up</h1>
+          <p>Please fill this form to create an account</p>
+
+          <label>Gender:</label>
+          <div class="gender-container">
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+          </div>
+
+          <br />
+          <label for="name">Name</label>
+          <input type="text" placeholder="Enter Name" name="name" required />
+
+          <label for="lastname">Lastname</label>
+          <input type="text" placeholder="Enter Lastname" name="lastname" required />
+
+          <label for="phone-number">Phone Number</label>
+          <input type="number" placeholder="Enter Phone Number" name="phone-number" required />
+
+          <fieldset>
+            <legend>Choose your hobbies:</legend>
+            <label><input type="checkbox" name="hobby" value="reading"> Reading</label>
+            <label><input type="checkbox" name="hobby" value="gaming"> Gaming</label>
+            <label><input type="checkbox" name="hobby" value="cooking"> Cooking</label>
+            <label><input type="checkbox" name="hobby" value="swimming"> Swimming</label>
+          </fieldset>
+          
+          <p>Selected hobbies: <span id="result">None selected</span></p>
+
+          <label for="email">Email</label>
+          <input type="text" placeholder="Enter Email" name="email" required />
+          
+          <label for="password">Password</label>
+          <input type="password" placeholder="Enter Password" name="password" required />
+          
+          <label for="password-confirm">Password Confirmation</label>
+          <input type="password" placeholder="Enter Password Confirmation" name="password-confirm" required />
+
+          <div class="buttons">
+            <button type="button" class="cancel">Cancel</button>
+            <button id="signup" type="button" class="signup">Signup</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>

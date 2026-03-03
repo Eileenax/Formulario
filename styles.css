@@ -1,0 +1,65 @@
+body {
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+#app {
+  width: 80%;
+}
+
+.container {
+  background-color: #D7AFED;
+  padding: 20px;
+  width: 100%;
+  border: 5px solid #8f5caa;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"] {
+  width: 100%;
+  padding: 15px;
+  box-sizing: border-box;
+  display: inline-block;
+  background: #f1f1f1;
+  margin: 10px 0;
+}
+
+.gender-container input, 
+fieldset input {
+  width: auto;
+  margin: 10px 5px;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  padding: 14px 20px;
+  margin: 8px 0;
+  width: 100%;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  opacity: 0.9;
+}
+
+.buttons::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.signup,
+.cancel {
+  float: left;
+  width: 50%;
+}
+
+.cancel {
+  background: #f44336;
+}
